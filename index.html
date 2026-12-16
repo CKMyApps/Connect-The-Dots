@@ -41,4 +41,7 @@ $('dialogContent').addEventListener('click',e=>{if(e.target.id==='pickCpu'){rese
 $('dialogContent').addEventListener('change',e=>{if(e.target.id==='soundChoice'){sound=e.target.value==='on';localStorage.setItem('condot-sound',sound?'on':'off');if(sound)beep(420)}else if(e.target.id==='levelChoice')game.difficulty=e.target.value});
 $('close').onclick=closeDialog;$('overlay').addEventListener('click',e=>{if(e.target===$('overlay'))closeDialog()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDialog()});draw();
 })();
-</script></body></html>
+</script><!-- Cloudflare Web Analytics -->
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"9d9104cbb1cb4f1a93ffa1e0dade2a8f"}'></script>
+<!-- End Cloudflare Web Analytics -->
+</body></html>
